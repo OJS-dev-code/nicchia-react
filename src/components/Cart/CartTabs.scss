@@ -1,0 +1,29 @@
+.cart-tabs {
+    display: flex;
+    margin: 32px auto 0;
+    border-bottom: 2px solid #e5e5e5;
+    width: 90%;
+  }
+  
+  .cart-tabs .tab {
+    background: none;
+    border: none;
+    font-size: 17px;
+    padding: 12px 32px 12px 32px;
+    color: #888;
+    border-bottom: 2px solid transparent;
+    cursor: pointer;
+    font-weight: 500;
+  }
+  
+  .cart-tabs .tab.active {
+    color: #111;
+    border-bottom: 2px solid #111;
+    position: relative;
+    top: 2px;
+  }
+  
+  .cart-tabs a.tab {
+    text-decoration: none !important;
+  }
+  

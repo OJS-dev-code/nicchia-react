@@ -1,0 +1,16 @@
+.product-table {
+  width: 100%;
+  min-height: 100vh;
+  background: #fff;
+  padding-top: 100px; // 헤더 높이 + 여유 공간
+
+  .loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    color: #666;
+  }
+} 

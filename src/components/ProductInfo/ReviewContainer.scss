@@ -1,0 +1,171 @@
+.review-section {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+  padding: 32px;
+  margin-bottom: 48px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  font-family: 'Inria Serif', serif;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.review-summary {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  margin-bottom: 32px;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.review-summary > div {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.summary-satisfaction {
+  height: 100%;
+}
+
+.summary-count, .summary-graph, .summary-write {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.summary-label {
+  font-size: 1rem;
+  color: #888;
+  margin-bottom: 4px;
+}
+
+.summary-score {
+  font-size: 1.3rem;
+  color: #000000;
+  font-weight: bold;
+}
+
+.star {
+  color: #f7b801;
+  font-size: 1.5rem;
+}
+
+.summary-graph {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  gap: 0px;
+}
+
+.bar {
+  width: 16px;
+  height: 80px; /* 높이 증가 */
+  background: #eee;
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  padding: 0 4px;
+}
+
+.bar-fill {
+  width: 100%;
+  transition: height 0.3s;
+  background: #222; /* 검정색으로 변경 */
+  border-radius: 6px 6px 0 0;
+  min-height: 8px; /* 최소 높이 증가 */
+}
+
+.summary-write {
+  gap: 8px;
+}
+
+.write-review-btn {
+  padding: 8px 16px;
+  border: 1.5px solid #bbb;
+  border-radius: 6px;
+  background: none;
+  color: #bbb;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.review-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.review-item {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  background: #faf9f7;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+}
+
+.review-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  margin-right: 16px;
+}
+
+.review-item > div:first-of-type {
+  flex: 1;
+}
+
+.review-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin-left: auto;
+  text-align: right;
+  gap: 2px;
+}
+
+.review-meta .star {
+  color: #f7b801;
+  font-size: 1.2rem;
+}
+
+.review-meta span:first-child {
+  color: #f7b801;
+}
+
+.summary-graph-labels {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 4px;
+  font-size: 0.95rem;
+  color: #222;
+}
+
+.summary-graph-labels span {
+  width: 16px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .review-section {
+    padding: 12px;
+  }
+}

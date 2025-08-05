@@ -1,0 +1,246 @@
+.footer {
+    width: 100%;
+    max-width: 1920px;
+    height: 100vh;
+    min-height: 480px;
+    margin: 0;
+    padding-top: 120px;
+    background: #F8EFE5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+
+    .newsletter-footer {
+        width: 100%;
+        max-width: 1920px;
+        margin: 0 auto;
+        padding: 48px 0 32px 0;
+        background: #F8EFE5;
+        text-align: center;
+
+        .newsletter-title {
+            font-size: 1.08rem;
+            color: #444;
+            margin-bottom: 32px;
+        }
+
+        .newsletter-form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 24px;
+            max-width: 420px;
+            margin: 0 auto;
+
+            .newsletter-input {
+                width: 100%;
+                max-width: 340px;
+                font-size: 1.1rem;
+                padding: 10px 16px;
+                border: none;
+                border-bottom: 3px solid #757575;
+                border-radius: 0;
+                background: none;
+                color: #222;
+                outline: none;
+                text-align: center;
+            }
+
+            .email-error {
+                color: #ff0000;
+                font-size: 0.9rem;
+                margin-top: -16px;
+                margin-bottom: -8px;
+            }
+
+            .newsletter-checkbox-row {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                font-size: 0.98rem;
+                color: #222;
+
+            }
+
+            .newsletter-btn {
+                background: #111;
+                color: #fff;
+                border: none;
+                border-radius: 2px;
+                padding: 10px 36px;
+                font-size: 1rem;
+                cursor: pointer;
+                font-family: 'Pretendard', 'Segoe UI', sans-serif;
+                transition: background 0.2s;
+
+                &:hover {
+                    background: #444;
+                }
+            }
+
+        }
+    }
+
+    .footer-social-qr {
+        width: 100%;
+        max-width: 1920px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: space-between;
+        padding: 32px 8vw 32px 8vw;
+        background: #F8EFE5;
+
+        .footer-social-block {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            color: #888;
+
+            .footer-social-title {
+                font-size: 1rem;
+                margin-bottom: 12px;
+                color: #888;
+                font-weight: 600;
+            }
+
+            .footer-social-icons {
+                display: flex;
+                flex-direction: row;
+                gap: 24px;
+
+                img {
+                    width: 38px;
+                    height: 38px;
+                    opacity: 0.7;
+                    transition: opacity 0.2s;
+                    cursor: pointer;
+
+                    &:hover {
+                        opacity: 1;
+                    }
+                }
+            }
+        }
+
+        .footer-qr-block {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: #888;
+
+            .footer-qr-title {
+                font-size: 1rem;
+                margin-bottom: 10px;
+                color: #888;
+                font-weight: 600;
+            }
+
+            .footer-qr-img {
+                width: 90px;
+                height: 90px;
+                display: block;
+            }
+        }
+    }
+
+    .footer-bottom-section {
+        width: 100%;
+        max-width: 1920px;
+        margin: 0 auto;
+        background: #F8EFE5;
+        padding: 24px 0 12px 0;
+        text-align: center;
+
+        .footer-links-row {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 48px;
+            margin-bottom: 16px;
+
+            .footer-links-col {
+                min-width: 180px;
+
+                .footer-links-title {
+                    font-size: 1.25rem;
+                    font-weight: 700;
+                    color: #444;
+                    margin-bottom: 8px;
+                    text-align: center;
+                    letter-spacing: -1px;
+                }
+
+                ul {
+                    list-style: none;
+                    padding: 0;
+                    margin: 0;
+
+                    li {
+                        font-size: 1.05rem;
+                        color: #222;
+                        margin-bottom: 4px;
+                        text-align: center;
+                    }
+                }
+            }
+        }
+
+        .footer-company-info {
+            color: #444;
+            font-size: 0.95rem;
+            margin-top: 8px;
+            line-height: 1.6;
+            text-align: center;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            .footer-company-list {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 12px 18px;
+                list-style: none;
+                padding: 0;
+                margin: 0;
+                justify-content: center;
+
+                li {
+                    white-space: nowrap;
+                    font-size: 1rem;
+                    color: #888;
+                    position: relative;
+
+                    &:not(:last-child)::after{
+                        content: '';
+                        width: 1px;
+                        height: 15px;
+                        position: absolute;
+                        top: 5px;
+                        right: -10px;
+                        background: #888;
+                    }
+
+                    a{
+                        color: #888;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 980px) {
+    .site-footer {
+        min-height: 100dvh;
+        height: 100dvh;
+    }
+
+    .footer-links-row {
+        gap: 12px;
+    }
+}

@@ -1,0 +1,11 @@
+.cart-empty-box{
+    padding: 40px 0;
+    .cart-empty-message{
+        padding:38px 0;
+        text-align: center;
+        color: #888;
+    }
+}
+.cart-empty-box hr{
+    border: 1px solid #f0f0f0;
+}

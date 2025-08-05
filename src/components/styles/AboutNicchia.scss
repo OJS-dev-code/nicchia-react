@@ -1,0 +1,90 @@
+.aboutnicchia {
+    width: 100%;
+    max-width: 1920px;
+    min-height: 100vh;
+    height: auto;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(120deg, #f5eee6 0%, #f7f3ed 100%);
+    overflow: hidden;
+    padding: 80px 0 0 0;
+    gap: 80px;
+}
+
+.aboutnicchia.sand-bg {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.brand-content {
+    max-width: 700px;
+    margin: 8vh 0 0 8vw;
+    text-align: left;
+    background: transparent;
+}
+
+.brand-title {
+    font-family: 'Inria Serif', serif;
+    font-size: 3.2rem;
+    font-weight: 700;
+    margin-bottom: 32px;
+    color: #222;
+    line-height: 1.2;
+}
+
+.brand-title.philosophy {
+    margin-top: 64px;
+}
+
+.brand-desc {
+    font-size: 1.18rem;
+    color: #222;
+    line-height: 2.2;
+    margin-bottom: 32px;
+    font-family: 'Pretendard', 'Segoe UI', sans-serif;
+    word-break: keep-all;
+}
+
+.brand-arch-image {
+    flex: 0 0 340px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    z-index: 2;
+}
+
+.brand-arch-image img {
+    width: 340px;
+    height: auto;
+    display: block;
+}
+
+.brand-stone-bg {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.brand-stone-bg img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+@media screen and (max-width:980px) {
+    .aboutnicchia {
+        min-height: 100dvh;
+        height: 100dvh;
+    }
+}

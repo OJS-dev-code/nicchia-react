@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Coral+Pixels&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+KR:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Coral+Pixels&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+KR:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+.sitemap-overlay {
+    opacity: 0;
+    transition: opacity 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    pointer-events: auto;
+    position: fixed;
+    top: 80px;
+    /* height of .main-header */
+    left: 0;
+    width: 100%;
+    background: #fff;
+    border: 1px solid #bfcad3;
+    z-index: 2001;
+    box-sizing: border-box;
+    min-height: 260px;
+    opacity: 0;
+    transition: opacity 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    display: none;
+
+    .sitemap-inner {
+        width: 100%;
+        padding: 48px 60px 48px 60px;
+        box-sizing: border-box;
+
+        .sitemap-columns {
+            display: flex;
+            gap: 120px;
+            justify-content: flex-start;
+
+            >div {
+                min-width: 200px;
+
+                &:last-child {
+                    margin-left: auto;
+                    padding-left: 48px;
+                    position: relative;
+                    display: flex;
+                    align-items: flex-start;
+
+                    &::before {
+                        content: '';
+                        position: absolute;
+                        left: 0;
+                        top: 0;
+                        height: 100%;
+                        width: 1.5px;
+                        background: #5C768B;
+                        border-radius: 1px;
+                    }
+                }
+
+
+                h2 {
+                    font-size: 1.5rem;
+                    font-weight: bold;
+                    margin-bottom: 20px;
+                    font-family: 'Inria Serif', serif;
+                    color: #222;
+
+                    a{
+                        &:hover,
+                        &:focus,
+                        &:active {
+                            color: #5C768B;
+                        }
+                    }
+                }
+
+                ul {
+                    list-style: none;
+                    padding: 0;
+                    margin: 0;
+
+                    li {
+                        font-size: 1.2rem;
+                        margin-bottom: 18px;
+                        font-family: 'Inria Serif', serif;
+
+
+                        a {
+                            color: inherit;
+                            text-decoration: none;
+                            transition: color 0.2s;
+                            font-weight: 500;
+
+                            &:hover,
+                            &:focus,
+                            &:active {
+                                color: #5C768B;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .sitemap-inner {
+        width: 100%;
+        padding: 24px 30px !important;
+        box-sizing: border-box;
+
+        .sitemap-columns {
+            gap: 40px !important;
+        }
+    }
+}
+
+@media screen and (max-width: 980px) {
+    .sitemap-overlay{
+        display: none !important;
+    }
+    .sitemap-backdrop{
+        display: none !important;
+    }
+}
+
+
+.sitemap-backdrop {
+    position: fixed;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    height: calc(100vh - 80px);
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 2000;
+    display: none;
+}
+
+.sitemap-backdrop.show {
+    display: block;
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.sitemap-overlay.show {
+    opacity: 1;
+    display: block;
+    pointer-events: auto;
+}
+
+.sitemap-overlay.hidden {
+    display: none;
+}

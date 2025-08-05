@@ -1,0 +1,25 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    background: #f5f5f5;
+}
+
+.cart-page {
+    min-width: 630px; // 630px 이하에서는 가로 스크롤 생성
+    width: 100%;
+    background: #faf9f7;
+    min-height: 100vh;
+    padding-top: 120px; // 헤더 높이만큼 패딩
+}
+
+.cart-container{
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #fff;
+    /* padding: 0 20px; */
+}

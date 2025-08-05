@@ -1,0 +1,50 @@
+.purchase-guide {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+  padding: 32px;
+  margin-bottom: 48px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.guide-list {
+  margin-top: 16px;
+}
+
+.guide-item {
+  border-bottom: 1px solid #eee;
+  padding: 12px 0;
+}
+
+.guide-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #000000;
+}
+
+.guide-header i {
+  transition: transform 0.3s;
+}
+
+.guide-header i.rotate {
+  transform: rotate(180deg);
+}
+
+.guide-content {
+  padding: 12px 0 0 0;
+  color: #444;
+  font-size: 1rem;
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .purchase-guide {
+    padding: 12px;
+  }
+}

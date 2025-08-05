@@ -1,0 +1,46 @@
+.home{
+    width: 100%;
+    background: transparent;
+    min-width: 630px; // 630px 이하에서는 가로 스크롤 생성
+
+    &.home-with-header {
+        padding-top: 260px; // 홈페이지 헤더 높이만큼 패딩 추가
+    }
+
+    // 스크롤 시 헤더가 작아진 상태
+    &:not(.home-with-header) {
+        padding-top: 80px; // 일반 헤더 높이만큼 패딩
+    }
+}
+
+// 모바일에서는 항상 작은 헤더 높이 사용
+@media screen and (max-width: 980px) {
+    .home {
+        &.home-with-header {
+            padding-top: 80px; // 모바일에서는 작은 헤더 높이만큼 패딩
+        }
+
+        &:not(.home-with-header) {
+            padding-top: 80px; // 모바일에서는 작은 헤더 높이만큼 패딩
+        }
+    }
+}
+
+// HomeSlider와 AboutNicchia가 각각 100vh 높이를 가지도록 설정
+.home-slider-section {
+    width: 100%;
+    height: 100vh;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-nicchia-section {
+    width: 100%;
+    height: 100vh;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

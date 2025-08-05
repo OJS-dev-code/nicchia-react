@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Coral+Pixels&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+KR:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Coral+Pixels&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+KR:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0; margin: 0; box-sizing: border-box; font-family : 'Inria Serif', 'Inter';
+}
+
+a{
+  text-decoration: none; color: #222;
+}
+
+li{
+  list-style: none;
+}
+
+.App {
+  min-width: 630px; // 630px 이하에서는 가로 스크롤 생성
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
